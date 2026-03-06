@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#10101010"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/ruleTitleText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rule"
+        android:textStyle="bold" />
+
+    <Switch
+        android:id="@+id/ruleEnabledSwitch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:checked="true"
+        android:text="Rule enabled" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Detection Type" />
+
+    <Spinner
+        android:id="@+id/ruleDetectionTypeSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Match Type" />
+
+    <Spinner
+        android:id="@+id/ruleMatchTypeSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/rulePatternEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Pattern (contoh: Lagi)"
+        android:inputType="text" />
+
+    <Switch
+        android:id="@+id/ruleUseFullScreenSwitch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:checked="true"
+        android:text="Deteksi seluruh layar" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ROI (0..1): x, y, w, h" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/ruleRoiXEdit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="x"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/ruleRoiYEdit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="y"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/ruleRoiWEdit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="w"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/ruleRoiHEdit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="h"
+            android:inputType="numberDecimal" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/ruleSelectRoiButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pilih ROI Visual" />
+
+    <TextView
+        android:id="@+id/ruleRoiSummaryText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ROI summary"
+        android:textSize="12sp" />
+
+    <Switch
+        android:id="@+id/ruleUseGlobalIntervalSwitch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:checked="true"
+        android:text="Gunakan global interval" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rule Interval Mode" />
+
+    <Spinner
+        android:id="@+id/ruleIntervalModeSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/ruleFixedMsEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Rule fixed interval ms"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/ruleRandomMinMsEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Rule random min ms"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/ruleRandomMaxMsEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Rule random max ms"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/ruleCooldownMsEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cooldown ms setelah trigger"
+        android:inputType="number" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Action Type" />
+
+    <Spinner
+        android:id="@+id/ruleActionTypeSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tap Mode" />
+
+    <Spinner
+        android:id="@+id/ruleTapModeSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/ruleTapOffsetXEdit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Tap offset X"
+            android:inputType="numberSigned" />
+
+        <EditText
+            android:id="@+id/ruleTapOffsetYEdit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Tap offset Y"
+            android:inputType="numberSigned" />
+    </LinearLayout>
+
+</LinearLayout>

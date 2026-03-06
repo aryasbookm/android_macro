@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Macro Starter</string>
+    <string name="accessibility_service_label">Macro Accessibility Service</string>
+    <string name="accessibility_service_desc">Automation service to detect replay text and continue battle.</string>
+    <string name="service_enabled">Service status: ENABLED</string>
+    <string name="service_disabled">Service status: DISABLED</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_tutorial">Tutorial</string>
+    <string name="menu_profile">Profile</string>
+</resources>

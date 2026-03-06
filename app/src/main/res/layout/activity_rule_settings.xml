@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Advanced Rule Settings"
+            android:textAppearance="@style/TextAppearance.MaterialComponents.Headline6" />
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Service status: unknown"
+            android:textAppearance="@style/TextAppearance.MaterialComponents.Body2" />
+
+        <Button
+            android:id="@+id/openAccessibilityButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Buka Accessibility" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Global"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/targetPackageEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Target package (opsional)"
+            android:inputType="text" />
+
+        <Switch
+            android:id="@+id/showIndicatorSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Tampilkan floating indicator" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Global Interval Mode" />
+
+        <Spinner
+            android:id="@+id/globalIntervalModeSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/globalFixedMsEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Global fixed interval ms (contoh 800)"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/globalRandomMinMsEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Global random min ms (contoh 800)"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/globalRandomMaxMsEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Global random max ms (contoh 3000)"
+            android:inputType="number" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="20dp" />
+
+        <include layout="@layout/view_rule_editor" android:id="@+id/ruleOneEditor" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="20dp" />
+
+        <include layout="@layout/view_rule_editor" android:id="@+id/ruleTwoEditor" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="16dp" />
+
+        <Button
+            android:id="@+id/loadDefaultsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Load Default" />
+
+        <Button
+            android:id="@+id/saveSettingsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Simpan Settings" />
+
+        <TextView
+            android:id="@+id/helpText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Settings di halaman ini tersimpan per-macro. Gunakan tombol Pilih ROI Visual untuk set area deteksi tanpa isi angka manual."
+            android:textAppearance="@style/TextAppearance.MaterialComponents.Caption" />
+
+    </LinearLayout>
+</ScrollView>

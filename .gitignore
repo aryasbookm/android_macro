@@ -1,0 +1,15 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+**/build/
+
+# Local machine config
+local.properties
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+
+# Logs
+*.log
